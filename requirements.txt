@@ -1,0 +1,6 @@
+# Submission-friendly entry point for the backend dependencies.
+-r backend/requirements.txt
+
+# Optional semantic retrieval profile. Install separately when the embedding
+# runtime/model is available in the target environment.
+# -r backend/requirements-semantic.txt

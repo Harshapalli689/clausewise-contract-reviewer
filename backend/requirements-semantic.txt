@@ -1,0 +1,4 @@
+# Optional semantic RAG profile. The core POC safely falls back to TF-IDF when
+# these packages are unavailable.
+chromadb>=0.5,<1
+sentence-transformers>=3,<4
